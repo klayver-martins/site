@@ -105,41 +105,6 @@
   </div>
 </template>
 
-<template id="tpl-pedido">
-  <div class="phone rounded-[44px] bg-navy-950 p-2.5 shadow-phone">
-    <div class="flex h-full flex-col overflow-hidden rounded-[34px] bg-navy-25">
-      <div class="flex flex-col gap-2.5 bg-navy-700 px-4 pb-4 pt-3.5">
-        <div class="flex items-center justify-between text-xs font-semibold text-white"><span>9:41</span><span class="h-5 w-[72px] rounded-full bg-navy-950"></span><span class="w-[30px]"></span></div>
-        <div class="flex items-center justify-between text-white"><b class="text-[17px] font-extrabold">Meus pedidos</b><span class="grid h-[30px] w-[30px] place-items-center rounded-full bg-white/15 text-[11px] font-bold">BA</span></div>
-      </div>
-      <div class="flex flex-1 flex-col gap-2 px-4 pb-4 pt-3">
-      <div class="flex flex-col gap-3.5 rounded-[18px] bg-white p-4">
-        <div class="flex items-center justify-between"><b class="text-sm font-bold">Pedido #10482</b><span class="rounded-full bg-brand-50 px-2 py-1 text-[10px] font-bold text-brand-700">Enviado</span></div>
-        <div class="grid grid-cols-2 gap-3">
-          <div class="rounded-xl bg-navy-25 px-3 py-2.5"><p class="text-[10px] font-medium text-mute">Itens</p><b class="text-sm font-extrabold">18</b></div>
-          <div class="rounded-xl bg-navy-25 px-3 py-2.5"><p class="text-[10px] font-medium text-mute">Total</p><b class="whitespace-nowrap text-[12px] font-extrabold">R$ 1.284,60</b></div>
-        </div>
-        <ul class="flex flex-col gap-2.5 text-[11.5px]">
-          <li class="flex items-center gap-2.5 font-semibold"><i class="h-3 w-3 rounded-full bg-brand-500"></i>Pedido recebido</li>
-          <li class="flex items-center gap-2.5 font-semibold"><i class="h-3 w-3 rounded-full bg-brand-500"></i>Em separação</li>
-          <li class="flex items-center gap-2.5 text-[#6A759A]"><i class="h-3 w-3 rounded-full bg-line"></i>Saiu para entrega</li>
-          <li class="flex items-center gap-2.5 text-[#6A759A]"><i class="h-3 w-3 rounded-full bg-line"></i>Entregue</li>
-        </ul>
-      </div>
-      <div class="flex items-center gap-2.5 rounded-[14px] bg-white p-3">
-        <span class="grid h-[30px] w-[30px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="check" class="h-4 w-4" stroke-width="2.5"></i></span>
-        <span><b class="block text-[11.5px] font-bold">Pedido confirmado</b><span class="text-[10px] text-mute">Recebido pela Lippaus</span></span>
-      </div>
-      <div class="flex items-center gap-2.5 rounded-[14px] bg-amber-50 p-3">
-        <span class="grid h-[30px] w-[30px] place-items-center rounded-full bg-amber-600 text-[13px] font-extrabold text-white">%</span>
-        <span><b class="block text-[11.5px] font-bold">Nova oferta para você</b><span class="text-[10px] text-mute">Válida até domingo</span></span>
-      </div>
-      <div class="mt-auto rounded-full bg-navy-700 py-3 text-center text-xs font-bold text-white">Repetir último pedido</div>
-      </div>
-    </div>
-  </div>
-</template>
-
 <template id="tpl-clube">
   <div class="phone rounded-[44px] bg-navy-950 p-2.5 shadow-phone">
     <div class="flex h-full flex-col overflow-hidden rounded-[34px] bg-navy-25">
@@ -233,10 +198,9 @@
   </div>
 
   <!-- celulares (sobrepostos à borda do hero) -->
-  <div data-hero-phones class="relative z-10 mx-auto -mt-[230px] flex max-w-[1000px] items-start justify-center gap-10 md:-mt-[260px]">
-    <div data-phone="catalogo" class="mt-16 hidden origin-top scale-90 lg:block"></div>
-    <div data-phone="pedido" class="origin-top scale-[.85] sm:scale-100"></div>
-    <div data-phone="clube" class="mt-16 hidden origin-top scale-90 lg:block"></div>
+  <div data-hero-phones class="relative z-10 mx-auto -mt-[230px] flex max-w-[1000px] items-start justify-center gap-12 md:-mt-[260px]">
+    <div data-phone="catalogo" class="origin-top scale-[.85] sm:scale-100"></div>
+    <div data-phone="clube" class="mt-16 hidden origin-top md:block"></div>
   </div>
 
   <!-- lojas -->
@@ -429,7 +393,8 @@
       <div class="relative mx-auto h-[620px] w-full max-w-[520px]">
         <div class="absolute left-1/2 top-[90px] h-[340px] w-[340px] -translate-x-1/2 rounded-full bg-brand-50 sm:h-[440px] sm:w-[440px]"></div>
         <div class="absolute right-0 top-10 h-[120px] w-[120px] rounded-full border-[24px] border-navy-700 opacity-[.12]"></div>
-        <div data-phone="pedido" class="absolute left-1/2 top-5 -translate-x-1/2"></div>
+        <div data-phone="clube" class="absolute left-0 top-14 hidden origin-top -rotate-6 scale-90 sm:block"></div>
+        <div data-phone="catalogo" class="absolute left-1/2 top-5 -translate-x-1/2 sm:left-auto sm:right-0 sm:translate-x-0 sm:rotate-3"></div>
       </div>
     </div>
   </section>

@@ -105,9 +105,8 @@ if (window.gsap && !reduceMotion) {
   gsap.timeline({ delay: 0.1 })
     .from('nav', { y: -20, autoAlpha: 0, duration: 0.6 })
     .from(heroItems, { y: 32, autoAlpha: 0, stagger: 0.1 }, '-=0.3')
-    // celular do meio primeiro, os laterais logo depois
-    .from(heroPhones[1] || [], { y: 140, autoAlpha: 0, duration: 1 }, '-=0.5')
-    .from([heroPhones[0], heroPhones[2]].filter(Boolean), { y: 180, autoAlpha: 0, duration: 1, stagger: 0.08 }, '-=0.8')
+    // celulares sobem um depois do outro
+    .from(heroPhones, { y: 160, autoAlpha: 0, duration: 1, stagger: 0.15 }, '-=0.5')
     // anima o contêiner (os <a> têm transition do Tailwind, que brigaria com o GSAP)
     .from('[data-hero-badges]', { y: 16, autoAlpha: 0, duration: 0.5 }, '-=0.5');
 
