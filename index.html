@@ -52,34 +52,54 @@
 <!-- ============ PHONE TEMPLATES (reutilizados nas seções) ============ -->
 <template id="tpl-catalogo">
   <div class="phone rounded-[44px] bg-navy-950 p-2.5 shadow-phone">
-    <div class="flex h-full flex-col gap-3 overflow-hidden rounded-[34px] bg-navy-25 px-4 pb-4 pt-3.5">
-      <div class="flex items-center justify-between text-xs font-semibold text-ink"><span>9:41</span><span class="h-5 w-[72px] rounded-full bg-navy-950"></span><span class="flex gap-1"><i class="h-2 w-3.5 rounded-sm bg-ink"></i><i class="h-2 w-2.5 rounded-sm bg-ink"></i></span></div>
-      <div class="flex items-center justify-between">
-        <img src="assets/img/logo/lipplus-logo-navy.svg" alt="Lipplus" class="h-5 w-auto" />
-        <span class="grid h-[30px] w-[30px] place-items-center rounded-full bg-navy-700 text-[11px] font-bold text-white">BA</span>
+    <div class="flex h-full flex-col overflow-hidden rounded-[34px] bg-navy-25">
+      <div class="flex flex-col gap-2.5 bg-navy-700 px-4 pb-4 pt-3.5">
+        <div class="flex items-center justify-between text-xs font-semibold text-white"><span>9:41</span><span class="h-5 w-[72px] rounded-full bg-navy-950"></span><span class="w-[30px]"></span></div>
+        <div class="flex items-center justify-between">
+          <img src="assets/img/logo/lipplus-logo-white.svg" alt="Lipplus" class="h-5 w-auto" />
+          <span class="grid h-[30px] w-[30px] place-items-center rounded-full bg-white/15 text-[11px] font-bold text-white">BA</span>
+        </div>
+        <div class="flex items-center gap-2 rounded-xl bg-white px-3 py-2 text-xs">
+          <i data-lucide="search" class="h-4 w-4 text-[#6A759A]" stroke-width="2.4"></i>
+          <span class="text-[#6A759A]">Buscar produtos, marcas…</span>
+        </div>
       </div>
-      <div class="flex items-center gap-2 rounded-xl border border-line bg-white px-3 py-2.5 text-xs text-navy-300">
-        <i data-lucide="search" class="h-4 w-4 text-[#6A759A]" stroke-width="2.4"></i>
-        <span class="text-[#6A759A]">Buscar produtos, marcas…</span>
-      </div>
-      <div class="rounded-2xl bg-gradient-to-r from-navy-700 to-navy-400 px-4 py-3.5">
-        <p class="text-[9px] font-bold tracking-wider text-brand-300">COMBO DA SEMANA</p>
-        <p class="text-[15px] font-extrabold leading-tight text-white">Leve mais, pague menos no fardo</p>
+      <div class="flex flex-1 flex-col gap-2 px-4 pb-4 pt-3">
+      <div class="rounded-2xl bg-brand-500 px-4 py-2.5">
+        <p class="text-[9px] font-bold tracking-wider text-brand-50">COMBO DA SEMANA</p>
+        <p class="text-[13px] font-extrabold leading-tight text-white">Leve mais, pague menos no fardo</p>
       </div>
       <div class="flex gap-1.5 text-[10.5px] font-semibold">
         <span class="rounded-full bg-navy-700 px-2.5 py-1.5 text-white">Cervejas</span>
         <span class="rounded-full border border-line bg-white px-2.5 py-1.5">Refrigerantes</span>
         <span class="rounded-full border border-line bg-white px-2.5 py-1.5">Águas</span>
       </div>
-      <ul class="flex flex-col gap-2">
-        <li class="flex items-center gap-2.5 rounded-xl bg-white p-2"><span class="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[10px] bg-brand-50 text-brand-700"><i data-lucide="beer" class="h-[18px] w-[18px]"></i></span><span class="min-w-0 flex-1"><b class="block truncate text-[10px] font-semibold">Cerveja long neck · cx 24</b><b class="text-[11.5px] font-extrabold text-brand-600">R$ 89,90</b></span><span class="grid h-[26px] w-[26px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="plus" class="h-3.5 w-3.5" stroke-width="3"></i></span></li>
-        <li class="flex items-center gap-2.5 rounded-xl bg-white p-2"><span class="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[10px] bg-[#E6ECFA] text-navy-700"><i data-lucide="cup-soda" class="h-[18px] w-[18px]"></i></span><span class="min-w-0 flex-1"><b class="block truncate text-[10px] font-semibold">Refrigerante lata · fardo 12</b><b class="text-[11.5px] font-extrabold text-brand-600">R$ 32,40</b></span><span class="grid h-[26px] w-[26px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="plus" class="h-3.5 w-3.5" stroke-width="3"></i></span></li>
-        <li class="flex items-center gap-2.5 rounded-xl bg-white p-2"><span class="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[10px] bg-amber-50 text-amber-600"><i data-lucide="zap" class="h-[18px] w-[18px]"></i></span><span class="min-w-0 flex-1"><b class="block truncate text-[10px] font-semibold">Energético lata · fardo 6</b><b class="text-[11.5px] font-extrabold text-brand-600">R$ 41,70</b></span><span class="grid h-[26px] w-[26px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="plus" class="h-3.5 w-3.5" stroke-width="3"></i></span></li>
-        <li class="flex items-center gap-2.5 rounded-xl bg-white p-2"><span class="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[10px] bg-sky-50 text-sky-600"><i data-lucide="droplets" class="h-[18px] w-[18px]"></i></span><span class="min-w-0 flex-1"><b class="block truncate text-[10px] font-semibold">Água mineral · fardo 12</b><b class="text-[11.5px] font-extrabold text-brand-600">R$ 18,90</b></span><span class="grid h-[26px] w-[26px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="plus" class="h-3.5 w-3.5" stroke-width="3"></i></span></li>
+      <ul class="grid grid-cols-2 gap-2">
+        <li class="flex flex-col gap-1.5 rounded-xl bg-white p-2">
+          <span class="grid h-[44px] place-items-center rounded-[10px] bg-brand-50"><svg viewBox="0 0 40 40" class="h-9 w-9" aria-hidden="true"><rect x="17" y="3" width="6" height="11" rx="2" fill="#0A7A4E"/><rect x="13.5" y="12" width="13" height="25" rx="5" fill="#00B071"/><rect x="13.5" y="20" width="13" height="8" fill="#fff" opacity=".9"/></svg></span>
+          <b class="h-[22px] text-[9.5px] font-semibold leading-[11px]">Cerveja long neck · cx 24</b>
+          <span class="flex items-center justify-between"><b class="text-[11px] font-extrabold text-brand-600">R$ 89,90</b><span class="grid h-[22px] w-[22px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="plus" class="h-3 w-3" stroke-width="3"></i></span></span>
+        </li>
+        <li class="flex flex-col gap-1.5 rounded-xl bg-white p-2">
+          <span class="grid h-[44px] place-items-center rounded-[10px] bg-[#E6ECFA]"><svg viewBox="0 0 40 40" class="h-9 w-9" aria-hidden="true"><rect x="12" y="7" width="16" height="28" rx="4" fill="#172A60"/><rect x="13.5" y="5" width="13" height="4" rx="2" fill="#AEB9D8"/><rect x="12" y="17" width="16" height="7" fill="#3D5FC4"/></svg></span>
+          <b class="h-[22px] text-[9.5px] font-semibold leading-[11px]">Refrigerante lata · fardo 12</b>
+          <span class="flex items-center justify-between"><b class="text-[11px] font-extrabold text-brand-600">R$ 32,40</b><span class="grid h-[22px] w-[22px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="plus" class="h-3 w-3" stroke-width="3"></i></span></span>
+        </li>
+        <li class="flex flex-col gap-1.5 rounded-xl bg-white p-2">
+          <span class="grid h-[44px] place-items-center rounded-[10px] bg-amber-50"><svg viewBox="0 0 40 40" class="h-9 w-9" aria-hidden="true"><rect x="13.5" y="5" width="13" height="30" rx="4" fill="#C07A00"/><rect x="15" y="3.5" width="10" height="3" rx="1.5" fill="#AEB9D8"/><path d="M21.5 11l-5 9h4l-1.5 8 5-9.5h-4z" fill="#fff"/></svg></span>
+          <b class="h-[22px] text-[9.5px] font-semibold leading-[11px]">Energético lata · fardo 6</b>
+          <span class="flex items-center justify-between"><b class="text-[11px] font-extrabold text-brand-600">R$ 41,70</b><span class="grid h-[22px] w-[22px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="plus" class="h-3 w-3" stroke-width="3"></i></span></span>
+        </li>
+        <li class="flex flex-col gap-1.5 rounded-xl bg-white p-2">
+          <span class="grid h-[44px] place-items-center rounded-[10px] bg-sky-50"><svg viewBox="0 0 40 40" class="h-9 w-9" aria-hidden="true"><rect x="17" y="3" width="6" height="5" rx="1.5" fill="#1F7FAF"/><path d="M15 10h10l2 5v18a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3V15z" fill="#9FD3EE"/><path d="M13 22c3-2 5 2 8 0s4-2 6 0" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span>
+          <b class="h-[22px] text-[9.5px] font-semibold leading-[11px]">Água mineral · fardo 12</b>
+          <span class="flex items-center justify-between"><b class="text-[11px] font-extrabold text-brand-600">R$ 18,90</b><span class="grid h-[22px] w-[22px] place-items-center rounded-full bg-brand-500 text-white"><i data-lucide="plus" class="h-3 w-3" stroke-width="3"></i></span></span>
+        </li>
       </ul>
       <div class="mt-auto flex items-center justify-between rounded-[14px] bg-navy-700 px-3.5 py-3 text-white">
         <span class="flex items-center gap-2 text-[11px] font-semibold"><i data-lucide="shopping-cart" class="h-4 w-4"></i>3 itens no carrinho</span>
         <b class="text-xs font-extrabold text-brand-300">R$ 213,90</b>
+      </div>
       </div>
     </div>
   </div>
@@ -87,9 +107,12 @@
 
 <template id="tpl-pedido">
   <div class="phone rounded-[44px] bg-navy-950 p-2.5 shadow-phone">
-    <div class="flex h-full flex-col gap-3 overflow-hidden rounded-[34px] bg-navy-25 px-4 pb-4 pt-3.5">
-      <div class="flex items-center justify-between text-xs font-semibold text-ink"><span>9:41</span><span class="h-5 w-[72px] rounded-full bg-navy-950"></span><span class="flex gap-1"><i class="h-2 w-3.5 rounded-sm bg-ink"></i><i class="h-2 w-2.5 rounded-sm bg-ink"></i></span></div>
-      <div class="flex items-center justify-between"><b class="text-[17px] font-extrabold">Meus pedidos</b><i data-lucide="shopping-cart" class="h-5 w-5"></i></div>
+    <div class="flex h-full flex-col overflow-hidden rounded-[34px] bg-navy-25">
+      <div class="flex flex-col gap-2.5 bg-navy-700 px-4 pb-4 pt-3.5">
+        <div class="flex items-center justify-between text-xs font-semibold text-white"><span>9:41</span><span class="h-5 w-[72px] rounded-full bg-navy-950"></span><span class="w-[30px]"></span></div>
+        <div class="flex items-center justify-between text-white"><b class="text-[17px] font-extrabold">Meus pedidos</b><span class="grid h-[30px] w-[30px] place-items-center rounded-full bg-white/15 text-[11px] font-bold">BA</span></div>
+      </div>
+      <div class="flex flex-1 flex-col gap-2 px-4 pb-4 pt-3">
       <div class="flex flex-col gap-3.5 rounded-[18px] bg-white p-4">
         <div class="flex items-center justify-between"><b class="text-sm font-bold">Pedido #10482</b><span class="rounded-full bg-brand-50 px-2 py-1 text-[10px] font-bold text-brand-700">Enviado</span></div>
         <div class="grid grid-cols-2 gap-3">
@@ -112,28 +135,34 @@
         <span><b class="block text-[11.5px] font-bold">Nova oferta para você</b><span class="text-[10px] text-mute">Válida até domingo</span></span>
       </div>
       <div class="mt-auto rounded-full bg-navy-700 py-3 text-center text-xs font-bold text-white">Repetir último pedido</div>
+      </div>
     </div>
   </div>
 </template>
 
 <template id="tpl-clube">
   <div class="phone rounded-[44px] bg-navy-950 p-2.5 shadow-phone">
-    <div class="flex h-full flex-col gap-3 overflow-hidden rounded-[34px] bg-navy-900 px-4 pb-4 pt-3.5">
-      <div class="flex items-center justify-between text-xs font-semibold text-white"><span>9:41</span><span class="h-5 w-[72px] rounded-full bg-navy-950"></span><span class="flex gap-1"><i class="h-2 w-3.5 rounded-sm bg-white"></i><i class="h-2 w-2.5 rounded-sm bg-white"></i></span></div>
-      <div class="flex items-center gap-2.5">
-        <img src="assets/img/logo/lipplus-gem-white.svg" alt="" class="h-[26px] w-auto" />
-        <div><p class="text-[9px] font-bold tracking-[.15em] text-brand-300">CLUBE</p><img src="assets/img/logo/lipplus-logo-white.svg" alt="Lipplus" class="h-[21px] w-auto" /></div>
+    <div class="flex h-full flex-col overflow-hidden rounded-[34px] bg-navy-25">
+      <div class="flex flex-col gap-2.5 bg-navy-700 px-4 pb-4 pt-3.5">
+        <div class="flex items-center justify-between text-xs font-semibold text-white"><span>9:41</span><span class="h-5 w-[72px] rounded-full bg-navy-950"></span><span class="w-[30px]"></span></div>
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2"><img src="assets/img/logo/lipplus-gem-white.svg" alt="" class="h-[22px] w-auto" /><div><p class="text-[8px] font-bold leading-none tracking-[.15em] text-brand-300">CLUBE</p><img src="assets/img/logo/lipplus-logo-white.svg" alt="Lipplus" class="h-[17px] w-auto" /></div></div>
+          <span class="grid h-[30px] w-[30px] place-items-center rounded-full bg-white/15 text-[11px] font-bold text-white">BA</span>
+        </div>
+        <div class="rounded-2xl bg-brand-500 px-4 py-3">
+          <p class="text-[10px] font-semibold text-brand-50">Pontos disponíveis</p>
+          <p class="flex items-end gap-1"><b class="text-[28px] font-extrabold leading-none text-white" data-count="3926">3.926</b><b class="text-[12px] font-bold text-brand-50">pts</b></p>
+        </div>
       </div>
-      <div class="rounded-[18px] bg-gradient-to-br from-brand-500 to-brand-700 p-4">
-        <p class="text-[11px] font-medium text-brand-50">Pontos disponíveis</p>
-        <p class="flex items-end gap-1"><b class="text-[30px] font-extrabold leading-none text-white" data-count="3926">3.926</b><b class="text-[13px] font-bold text-brand-50">pts</b></p>
-      </div>
-      <ul class="flex flex-col gap-2 text-[10.5px]">
-        <li class="flex items-center justify-between rounded-xl bg-white/[.06] px-3 py-[11px]"><span class="font-medium text-navy-200">Pedido 10482 · entregue</span><b class="text-[11.5px] font-extrabold text-brand-300">+1.284 pts</b></li>
-        <li class="flex items-center justify-between rounded-xl bg-white/[.06] px-3 py-[11px]"><span class="font-medium text-navy-200">Pedido 10391 · a liberar</span><b class="text-[11.5px] font-extrabold text-navy-300">+642 pts</b></li>
-        <li class="flex items-center justify-between rounded-xl bg-white/[.06] px-3 py-[11px]"><span class="font-medium text-navy-200">Pedido 10277 · entregue</span><b class="text-[11.5px] font-extrabold text-brand-300">+873 pts</b></li>
+      <div class="flex flex-1 flex-col gap-2 px-4 pb-4 pt-3">
+      <b class="text-[13px] font-extrabold">Extrato de pontos</b>
+      <ul class="flex flex-col gap-2">
+        <li class="flex items-center justify-between rounded-xl bg-white p-2.5"><span class="flex items-center gap-2.5"><span class="grid h-[30px] w-[30px] place-items-center rounded-[9px] bg-brand-50 text-brand-700"><i data-lucide="check" class="h-4 w-4" stroke-width="2.4"></i></span><span><b class="block text-[10.5px] font-semibold">Pedido 10482</b><span class="text-[9.5px] text-mute">Entregue</span></span></span><b class="text-[11px] font-extrabold text-brand-600">+1.284 pts</b></li>
+        <li class="flex items-center justify-between rounded-xl bg-white p-2.5"><span class="flex items-center gap-2.5"><span class="grid h-[30px] w-[30px] place-items-center rounded-[9px] bg-amber-50 text-amber-600"><i data-lucide="clock" class="h-4 w-4" stroke-width="2.4"></i></span><span><b class="block text-[10.5px] font-semibold">Pedido 10391</b><span class="text-[9.5px] text-mute">A liberar</span></span></span><b class="text-[11px] font-extrabold text-amber-600">+642 pts</b></li>
+        <li class="flex items-center justify-between rounded-xl bg-white p-2.5"><span class="flex items-center gap-2.5"><span class="grid h-[30px] w-[30px] place-items-center rounded-[9px] bg-brand-50 text-brand-700"><i data-lucide="check" class="h-4 w-4" stroke-width="2.4"></i></span><span><b class="block text-[10.5px] font-semibold">Pedido 10277</b><span class="text-[9.5px] text-mute">Entregue</span></span></span><b class="text-[11px] font-extrabold text-brand-600">+873 pts</b></li>
       </ul>
-      <div class="mt-auto flex items-center justify-between rounded-full bg-brand-500 px-4 py-3 text-xs font-bold text-white">Trocar por produtos<i data-lucide="arrow-right" class="h-4 w-4"></i></div>
+      <div class="mt-auto flex items-center justify-between rounded-[14px] bg-navy-700 px-3.5 py-3 text-xs font-bold text-white">Trocar por produtos<i data-lucide="arrow-right" class="h-4 w-4"></i></div>
+      </div>
     </div>
   </div>
 </template>
